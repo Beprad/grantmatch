@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-23",
-  "last_checked": "2026-11-23",
+  "last_updated": "2026-11-30",
+  "last_checked": "2026-11-30",
   "new_this_run": 1,
   "items": [
     {
@@ -202,6 +202,25 @@
       "summary": "UNIVERSITY OF VIENNA:\nWe are seeking to appoint an outstanding scholar to advance and help shape the full scope of the interdisciplinary field of early historical ...\nVienna (Landbezirke) (AT)",
       "zones": [],
       "specs": [],
+      "auto": true,
+      "validated": true,
+      "active": true
+    },
+    {
+      "id": "9849c82a64",
+      "type": "postdoc",
+      "source": "THE Jobs – Archaeology postdoc",
+      "country": "uk",
+      "flag": "🇬🇧",
+      "title": "DURHAM UNIVERSITY: Postdoctoral Research Associate - Aegean Unbound",
+      "url": "https://www.timeshighereducation.com/unijobs/listing/418031/postdoctoral-research-associate-aegean-unbound/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+      "published": "2026-11-25",
+      "deadline": null,
+      "summary": "£39,560 - £45,641 per annum:\n\nDURHAM UNIVERSITY:\nWe are looking for a Postdoctoral Research Associate in Landscape Archaeology to join our 3-year project ...\nDurham, United Kingdom",
+      "zones": [],
+      "specs": [
+        "archeo_env"
+      ],
       "auto": true,
       "validated": true,
       "active": true
