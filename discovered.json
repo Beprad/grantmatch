@@ -1,29 +1,8 @@
 {
-  "last_updated": "2026-11-30",
-  "last_checked": "2026-11-30",
-  "new_this_run": 1,
+  "last_updated": "2026-12-07",
+  "last_checked": "2026-12-07",
+  "new_this_run": 0,
   "items": [
-    {
-      "id": "527ab08e7e",
-      "type": "mcf",
-      "source": "THE Jobs – Archaeology postdoc",
-      "country": "uk",
-      "flag": "🇬🇧",
-      "title": "UNIVERSITY OF OTAGO: Lecturer/Senior Lecturer - Social Anthropology",
-      "url": "https://www.timeshighereducation.com/unijobs/listing/415151/lecturer-senior-lecturer-social-anthropology/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
-      "published": "2026-09-03",
-      "deadline": null,
-      "summary": "$97,377 to $137,444 per annum:\n\nUNIVERSITY OF OTAGO:\nApplications are invited for a Lecturer or Senior Lecturer in Social Anthropology. \nDunedin, New Zealand",
-      "zones": [
-        "oceanie"
-      ],
-      "specs": [
-        "anthropo"
-      ],
-      "auto": true,
-      "validated": true,
-      "active": true
-    },
     {
       "id": "48ff59e1f7",
       "type": "postdoc",
