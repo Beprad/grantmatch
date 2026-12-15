@@ -1,27 +1,8 @@
 {
-  "last_updated": "2026-12-07",
-  "last_checked": "2026-12-07",
-  "new_this_run": 0,
+  "last_updated": "2026-12-15",
+  "last_checked": "2026-12-15",
+  "new_this_run": 1,
   "items": [
-    {
-      "id": "48ff59e1f7",
-      "type": "postdoc",
-      "source": "THE Jobs – Archaeology postdoc",
-      "country": "uk",
-      "flag": "🇬🇧",
-      "title": "UNIVERSITY OF VIENNA: University Assistant Postdoctoral, Historical and Cultural Studies",
-      "url": "https://www.timeshighereducation.com/unijobs/listing/415507/university-assistant-postdoctoral-historical-and-cultural-studies/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
-      "published": "2026-09-14",
-      "deadline": null,
-      "summary": "The monthly gross salary is 5079,50 € (14x/year):\n\nUNIVERSITY OF VIENNA:\nThe Department of Prehistory and Historical Archaeology is advertising a full-time position (University assistant postdoctoral ...\nVienna (Landbezirke) (AT)",
-      "zones": [],
-      "specs": [
-        "prehist"
-      ],
-      "auto": true,
-      "validated": true,
-      "active": true
-    },
     {
       "id": "64cc41a4a7",
       "type": "postdoc",
@@ -200,6 +181,25 @@
       "specs": [
         "archeo_env"
       ],
+      "auto": true,
+      "validated": true,
+      "active": true
+    },
+    {
+      "id": "1f3ef20aac",
+      "type": "postdoc",
+      "source": "Calenda – Bourses & emploi",
+      "country": "france",
+      "flag": "🇫🇷",
+      "title": "Post-doctorat de deux ans en sciences humaines et sociales / santé - programme de recherche interdisciplinaire « Fin de vie »",
+      "url": "https://calenda.org/1451247",
+      "published": "2026-12-10",
+      "deadline": null,
+      "summary": "Dans le cadre du programme de recherche interdisciplinaire (PRI) sur la fin de vie, opéré par l’université Marie et Louis Pasteur et dont Fare Pasifika est partenaire, nous recrutons un·e post-doctorant·e pour une durée de deux ans, qui sera en charge de mettre en œuvre l’enquête qualitative consacrée aux parcours et trajectoires de fin de vie en Polynésie française, depuis la préparation du terra",
+      "zones": [
+        "france"
+      ],
+      "specs": [],
       "auto": true,
       "validated": true,
       "active": true
