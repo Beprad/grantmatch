@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-15",
-  "last_checked": "2026-12-15",
+  "last_updated": "2026-12-21",
+  "last_checked": "2026-12-21",
   "new_this_run": 1,
   "items": [
     {
@@ -198,6 +198,26 @@
       "summary": "Dans le cadre du programme de recherche interdisciplinaire (PRI) sur la fin de vie, opéré par l’université Marie et Louis Pasteur et dont Fare Pasifika est partenaire, nous recrutons un·e post-doctorant·e pour une durée de deux ans, qui sera en charge de mettre en œuvre l’enquête qualitative consacrée aux parcours et trajectoires de fin de vie en Polynésie française, depuis la préparation du terra",
       "zones": [
         "france"
+      ],
+      "specs": [],
+      "auto": true,
+      "validated": true,
+      "active": true
+    },
+    {
+      "id": "d287d00701",
+      "type": "mcf",
+      "source": "THE Jobs – Archaeology postdoc",
+      "country": "uk",
+      "flag": "🇬🇧",
+      "title": "FLINDERS UNIVERSITY: Lecturer in Maritime Archaeology",
+      "url": "https://www.timeshighereducation.com/unijobs/listing/418674/lecturer-in-maritime-archaeology/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+      "published": "2026-12-15",
+      "deadline": null,
+      "summary": "$115,871 - $137,122 p.a:\n\nFLINDERS UNIVERSITY:\nThis exciting opportunity will see you contribute to the advancement of Archaeology through high-quality teaching, innovative research ...\nAdelaide, Australia",
+      "zones": [
+        "asie_sud",
+        "oceanie"
       ],
       "specs": [],
       "auto": true,
